@@ -247,7 +247,7 @@ SwiftParcel reaches **Richardson Maturity Model Level 2** because it separates d
 | Build Mode | Entry JS Chunk | Lazy Chunk | Total Modules |
 | --- | --- | --- | --- |
 | **Before Lazy Loading** (eager import) | `index-CBSkcXv1.js` — **184.91 kB** (`58.92 kB` gzip) | None (bundled in main entry) | 43 |
-| **After Lazy Loading** (`React.lazy`) | `index-CbM7-LdF.js` — **181.55 kB** (`58.57 kB` gzip) | `AgentPanel-C0-HpetW.js` — **4.61 kB** (`1.60 kB` gzip) | 44 |
+| **After Lazy Loading** (`React.lazy`) | `index-Ogv1TeMH.js` — **181.55 kB** (`58.57 kB` gzip) | `AgentPanel-CJOOmAR-.js` — **4.61 kB** (`1.59 kB` gzip) | 44 |
 
 ### How to Capture Slow 3G Network Tab Evidence
 
@@ -267,12 +267,12 @@ SwiftParcel reaches **Richardson Maturity Model Level 2** because it separates d
 
 ### Postman Response-Time Evidence Table (Complete During Postman Testing)
 
-| Category | Header (`X-Cache`) | Run 1 (ms) | Run 2 (ms) | Run 3 (ms) |
-| --- | --- | --- | --- | --- |
-| **First `GET /api/v1/hubs` (after MISS/invalidation)** | `MISS` | _Record in Postman_ | _Record in Postman_ | _Record in Postman_ |
-| **Subsequent `GET /api/v1/hubs` (within 60s TTL)** | `HIT` | _Record in Postman_ | _Record in Postman_ | _Record in Postman_ |
+| Category | Header (`X-Cache`) | Run 1 (ms) | Run 2 (ms) | Run 3 (ms) | Average (ms) |
+| --- | --- | --- | --- | --- | --- |
+| **First `GET /api/v1/hubs` (after MISS/invalidation)** | `MISS` | _Record in Postman_ | _Record in Postman_ | _Record in Postman_ | _Average_ |
+| **Subsequent `GET /api/v1/hubs` (within 60s TTL)** | `HIT` | _Record in Postman_ | _Record in Postman_ | _Record in Postman_ | _Average_ |
 
-*(Automated Node HTTP verification measured `24.89 ms` on cache `MISS` vs `1.49 ms`, `1.45 ms`, and `1.00 ms` on consecutive cache `HIT` responses.)*
+*(Automated Node HTTP verification measured `24.89 ms` on cache `MISS` vs `1.49 ms`, `1.45 ms`, and `1.00 ms` — average `1.31 ms` — on consecutive cache `HIT` responses.)*
 
 **Explanation:** Cache `HIT` responses are significantly faster because the hub list is served directly from process RAM via `node-cache` without incurring MongoDB query parsing, network round-trip, or disk/BSON deserialization latency.
 

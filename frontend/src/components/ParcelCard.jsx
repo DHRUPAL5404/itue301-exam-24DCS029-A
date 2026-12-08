@@ -1,9 +1,9 @@
 const STATUS_COLORS = {
   booked: { bg: '#dbeafe', text: '#1d4ed8', border: '#93c5fd' },
-  'in-transit': { bg: '#fef3c7', text: '#b45309', border: '#fcd34d' },
+  'in-transit': { bg: '#ffedd5', text: '#c2410c', border: '#fdba74' },
   'out-for-delivery': { bg: '#ede9fe', text: '#6d28d9', border: '#c4b5fd' },
   delivered: { bg: '#dcfce7', text: '#15803d', border: '#86efac' },
-  cancelled: { bg: '#fee2e2', text: '#b91c1c', border: '#fca5a5' },
+  cancelled: { bg: '#f1f5f9', text: '#475569', border: '#cbd5e1' },
 };
 
 const ParcelCard = ({

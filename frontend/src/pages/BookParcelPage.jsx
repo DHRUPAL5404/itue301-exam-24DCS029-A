@@ -214,7 +214,7 @@ const BookParcelPage = () => {
         <aside className="card summary-card">
           <h2 className="card-title">Fare Estimate</h2>
           <div className="fare-box">
-            <span className="fare-label">Estimated Charge</span>
+            <span className="fare-label">Estimated charge:</span>
             <strong className="fare-amount">₹{estimatedCharge}</strong>
           </div>
           <ul className="fare-breakdown">
