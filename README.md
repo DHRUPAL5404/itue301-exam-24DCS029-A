@@ -269,8 +269,8 @@ SwiftParcel reaches **Richardson Maturity Model Level 2** because it separates d
 
 | Category | Header (`X-Cache`) | Run 1 (ms) | Run 2 (ms) | Run 3 (ms) | Average (ms) |
 | --- | --- | --- | --- | --- | --- |
-| **First `GET /api/v1/hubs` (after MISS/invalidation)** | `MISS` | 3.50 | 4.78 | 2.90 | **3.73** |
-| **Subsequent `GET /api/v1/hubs` (within 60s TTL)** | `HIT` | 1.29 | 1.20 | 0.92 | **1.14** |
+| **First `GET /api/v1/hubs` (after MISS/invalidation)** | `MISS` | 3.99 | 3.68 | 2.67 | **3.45** |
+| **Subsequent `GET /api/v1/hubs` (within 60s TTL)** | `HIT` | 1.71 | 1.09 | 1.02 | **1.27** |
 
 **Explanation:** Cache `HIT` responses are significantly faster because the hub list is served directly from process RAM via `node-cache` without incurring MongoDB query parsing, network round-trip, or disk/BSON deserialization latency.
 
