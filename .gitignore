@@ -20,3 +20,9 @@ npm-debug.log*
 .DS_Store
 Thumbs.db
 
+# Local submission artifacts
+screenshots/
+24DCS029_SetA_Report.pdf
+generate_report.py
+
+
